@@ -341,7 +341,7 @@ class PageWorkspace(ctk.CTkFrame):
             icon_lbl.place(relx=0.5, rely=0.5, anchor="center")
 
             title_lbl = ctk.CTkLabel(inner, text=t(label_key),
-                                     font=ctk.CTkFont(size=12, weight="bold", family="Times New Roman"),
+                                     font=ctk.CTkFont(size=14, weight="bold", family="Times New Roman"),
                                      text_color=TEXT_PRIMARY)
             title_lbl.pack(pady=(0, 7))
 

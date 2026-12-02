@@ -166,10 +166,6 @@ class TestPilotApp(ctk.CTk):
 
         self.bind("<Configure>", self._on_configure, add="+")
 
-        # 临时调试钩子：设置 TP_DUMP 环境变量后把布局几何写入 %TEMP%\tp_layout.txt
-        if os.environ.get("TP_DUMP"):
-            self.after(14000, self._debug_dump_layout)
-
         # 首次启动的信任指南：等预热结束再弹，避免和遮罩抢屏幕
         self._trust_pending = True
 
@@ -566,58 +562,6 @@ class TestPilotApp(ctk.CTk):
         # 静默预热被这次点击打断了，等这一页画完再接着预热其余的
         if self._prebuilding and self._prebuild_paused:
             self.after(200, self._resume_prebuild)
-
-    def _debug_dump_layout(self):
-        """临时：把工作台页面的几何写文件，用于排查布局被裁切"""
-        import tempfile
-        lines = []
-
-        def w(s):
-            lines.append(s)
-
-        try:
-            w("window %dx%d" % (self.winfo_width(), self.winfo_height()))
-            w("container %dx%d" % (self._container.winfo_width(), self._container.winfo_height()))
-            page = self._pages.get("workspace")
-            w("page %dx%d req=%dx%d" % (page.winfo_width(), page.winfo_height(),
-                                        page.winfo_reqwidth(), page.winfo_reqheight()))
-            body = None
-            for c in page.winfo_children():
-                gi = c.grid_info()
-                if gi and gi.get("row") == 1:
-                    body = c
-                    break
-            w("body %dx%d req=%dx%d" % (body.winfo_width(), body.winfo_height(),
-                                        body.winfo_reqwidth(), body.winfo_reqheight()))
-            for i in (0, 1):
-                w("  col%d bbox=%s" % (i, body.grid_bbox(i, 0)))
-
-            def walk(wd, depth=0):
-                if depth > 6:
-                    return
-                if hasattr(wd, "_parent_canvas"):
-                    cv = wd._parent_canvas
-                    w("scroll parent=%dx%d canvas=%dx%d inner=%dx%d kids=%d" % (
-                        wd._parent_frame.winfo_width(), wd._parent_frame.winfo_height(),
-                        cv.winfo_width(), cv.winfo_height(),
-                        wd.winfo_width(), wd.winfo_height(),
-                        len(wd.winfo_children())))
-                    for k in wd.winfo_children()[:3]:
-                        w("   card %dx%d col=%s" % (k.winfo_width(), k.winfo_height(),
-                                                    k.grid_info().get("column")))
-                for k in wd.winfo_children():
-                    walk(k, depth + 1)
-
-            walk(page)
-        except Exception as e:
-            w("ERR %r" % (e,))
-
-        path = os.path.join(tempfile.gettempdir(), "tp_layout.txt")
-        try:
-            with open(path, "w", encoding="utf-8") as f:
-                f.write("\n".join(lines))
-        except Exception:
-            pass
 
     def _safe_on_show(self, page):
         try:
