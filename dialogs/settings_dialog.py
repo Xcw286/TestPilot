@@ -15,14 +15,25 @@ def _CHANGELOG_ZH():
             "version": "0.0.6",
             "date": "2026-12-02",
             "content": (
-                "优化 & 维护：\n"
-                "• 清理临时探测模块代码，精简代码结构\n"
-                "• 优化工作台页面显示与交互体验\n\n"
+                "功能优化 & 问题修复：\n"
+                "• 全局性能深度优化，大幅提升程序整体运行流畅度，优化启动速度与操作响应体验\n"
+                "• 升级重载测试套件，兼容支持 BGS2.0、BGS3.0 双版本脚本测试能力，适配更多测试场景\n"
+                "• 修改了禁用.bat，在测试空闲内存之前将 persist.sys.cam_bgs_process_enabled 改为 false，然后正常执行禁用组件功能\n"
+                "• 优化 Bug2go 导出功能，修复文件导出异常、数据不全等相关问题，提升导出稳定性与文件完整性\n"
+                "• 修复多项历史已知功能缺陷，进一步提升软件整体稳定性\n\n"
+                "拓展测试模块新增能力：\n"
+                "• 新增 Video Jitter 视频抖动自动化测试套件，完整落地自动化脚本测试效果\n"
+                "• 新增 Video Jitter PTS 帧数据分析，支持 matplotlib 可视化图表生成，直观展示视频抖动、帧异常数据\n"
+                "• 手动 Video Jitter 测试新增外部视频导入分析功能，支持离线视频导入解析、判定掉帧异常情况\n"
+                "• 新增 Lost Photo 测试套件，同步适配支持 BGS2.0、BGS3.0 双版本脚本自动化测试\n"
+                "• 新增 Lost Photo 检查照片机制，例如照片数量、照片质量的检查功能\n\n"
                 "下载渠道：\n"
                 "• GitHub：https://github.com/Xcw286/TestPilot\n"
                 "• Gitee：https://gitee.com/xuande286/test-pilot\n\n"
                 "备注：\n"
-                "1、如使用过程中遇到异常问题，请及时反馈，便于后续迭代优化。"
+                "1、本次新增内容较大，程序使用时会出现卡顿现象为正常，待后续优化改善。\n"
+                "2、云盘、乐聊渠道下载会触发拦截风险提示，只能通过U盘进行分享。\n"
+                "3、如使用过程中遇到异常问题，请及时反馈，便于后续迭代优化。"
             ),
         },
         {
@@ -147,14 +158,25 @@ def _CHANGELOG_EN():
             "version": "0.0.6",
             "date": "2026-12-02",
             "content": (
-                "Optimization & Maintenance:\n"
-                "• Cleaned up temporary probe module code to streamline code structure\n"
-                "• Optimized workspace page display and interaction experience\n\n"
+                "Optimization & Bug Fixes:\n"
+                "• Deep global performance optimization, greatly improving overall smoothness, startup speed and response time\n"
+                "• Upgraded the overload test suite to support both BGS2.0 and BGS3.0 scripts for more test scenarios\n"
+                "• Updated the disable .bat script: persist.sys.cam_bgs_process_enabled is now set to false before idle memory testing, then components are disabled as usual\n"
+                "• Optimized the Bug2go export feature, fixing export errors and incomplete data for better stability and file integrity\n"
+                "• Fixed multiple known historical defects to further improve overall stability\n\n"
+                "New Capabilities in Extended Test:\n"
+                "• Added the Video Jitter automated test suite, delivering fully automated script testing\n"
+                "• Added Video Jitter PTS frame data analysis with matplotlib chart generation to visualize jitter and frame anomalies\n"
+                "• Manual Video Jitter now supports importing external videos for offline analysis and drop-frame detection\n"
+                "• Added the Lost Photo test suite with both BGS2.0 and BGS3.0 automated script support\n"
+                "• Added Lost Photo verification checks, including photo count and photo quality\n\n"
                 "Download:\n"
                 "• GitHub: https://github.com/Xcw286/TestPilot\n"
                 "• Gitee: https://gitee.com/xuande286/test-pilot\n\n"
                 "Notes:\n"
-                "1. If you encounter any issues, please report them for future improvements."
+                "1. This update includes significant changes; temporary lag is normal and will be optimized.\n"
+                "2. Cloud drive and chat app downloads may trigger security warnings. Use USB transfer.\n"
+                "3. If you encounter any issues, please report them for future improvements."
             ),
         },
         {
