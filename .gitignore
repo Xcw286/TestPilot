@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Build artifacts
+build/
+dist/
+_internal/
+localpycs/
+_temp_scripts/
+*.spec
+
+# Compiled / Executable
+*.exe
+*.pyd
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Config (may contain sensitive info)
+user_config.json
+
+# Temp
+_temp_scripts/
+xref-*.html

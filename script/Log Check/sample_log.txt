@@ -1,0 +1,14 @@
+[2026-07-03 10:00:01] Camera init, sceneMode = HDR
+[2026-07-03 10:00:02] Sensor _TEMP reading: 42.5C
+[2026-07-03 10:00:03] Beauty enabled: FaceBeauty level=3
+[2026-07-03 10:00:04] Processing BeautyMode portrait
+[2026-07-03 10:00:05] PortraitBeauty applied
+[2026-07-03 10:00:06] AIBeauty enhancement active
+[2026-07-03 10:00:07] BeautyShot captured
+[2026-07-03 10:00:08] beauty_mode = on, portrait_mode = front
+[2026-07-03 10:00:09] Converting mirror image to JPG image complete
+[2026-07-03 10:00:10] sceneMode switched to NIGHT
+[2026-07-03 10:00:11] Normal log line without any keyword
+[2026-07-03 10:00:12] CPU _TEMP warning: 85C
+[2026-07-03 10:00:13] Another normal log line
+[2026-07-03 10:00:14] sceneMode = AUTO, saving mirror image to JPG image
