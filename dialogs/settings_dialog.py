@@ -12,6 +12,20 @@ from lang import t
 def _CHANGELOG_ZH():
     return [
         {
+            "version": "0.0.6",
+            "date": "2026-12-02",
+            "content": (
+                "优化 & 维护：\n"
+                "• 清理临时探测模块代码，精简代码结构\n"
+                "• 优化工作台页面显示与交互体验\n\n"
+                "下载渠道：\n"
+                "• GitHub：https://github.com/Xcw286/TestPilot\n"
+                "• Gitee：https://gitee.com/xuande286/test-pilot\n\n"
+                "备注：\n"
+                "1、如使用过程中遇到异常问题，请及时反馈，便于后续迭代优化。"
+            ),
+        },
+        {
             "version": "0.0.5",
             "date": "2026-11-03",
             "content": (
@@ -129,6 +143,20 @@ def _CHANGELOG_ZH():
 
 def _CHANGELOG_EN():
     return [
+        {
+            "version": "0.0.6",
+            "date": "2026-12-02",
+            "content": (
+                "Optimization & Maintenance:\n"
+                "• Cleaned up temporary probe module code to streamline code structure\n"
+                "• Optimized workspace page display and interaction experience\n\n"
+                "Download:\n"
+                "• GitHub: https://github.com/Xcw286/TestPilot\n"
+                "• Gitee: https://gitee.com/xuande286/test-pilot\n\n"
+                "Notes:\n"
+                "1. If you encounter any issues, please report them for future improvements."
+            ),
+        },
         {
             "version": "0.0.5",
             "date": "2026-11-03",

@@ -37,7 +37,7 @@ _ZH = {
     "splash.connected": " 台设备已连接",
 
     # ── 主窗口 ──
-    "app.title": "TestPilot v0.0.5",
+    "app.title": "TestPilot v0.0.6",
     "app.preparing": "正在准备界面",
 
     # ═══ 工作台 ═══
@@ -854,7 +854,7 @@ _ZH = {
     # ── 设置/关于 ──
     "settings.about_title": "关于 TestPilot",
     "settings.version_info": "版本信息",
-    "settings.version_value": "应用版本号 0.0.5 / 资源版本号 0.0.5",
+    "settings.version_value": "应用版本号 0.0.6 / 资源版本号 0.0.6",
     "settings.contact": "联系我们",
     "settings.contact_value": "xingab1 / WH Camera Test",
     "settings.changelog": "更新内容",
@@ -1406,7 +1406,7 @@ _EN = {
     "splash.connected": " device(s) connected",
 
     # ── Main Window ──
-    "app.title": "TestPilot v0.0.5",
+    "app.title": "TestPilot v0.0.6",
     "app.preparing": "Preparing interface",
 
     # ═══ Workspace ═══
@@ -2217,7 +2217,7 @@ _EN = {
     # ── Settings/About ──
     "settings.about_title": "About TestPilot",
     "settings.version_info": "Version Info",
-    "settings.version_value": "App Version 0.0.5 / Resource Version 0.0.5",
+    "settings.version_value": "App Version 0.0.6 / Resource Version 0.0.6",
     "settings.contact": "Contact Us",
     "settings.contact_value": "xingab1 / WH Camera Test",
     "settings.changelog": "Changelog",
